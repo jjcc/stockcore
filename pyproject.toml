@@ -1,0 +1,17 @@
+[project]
+name = "stockcore"
+version = "0.1.1"
+description = "Shared eroya daily prices, listing segments, trend runs and industry indices"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy>=1.26", "pandas>=2.2", "duckdb>=2.0.0"]
+
+[dependency-groups]
+dev = ["pytest>=8", "pyarrow>=16"]
+
+[build-system]
+requires = ["uv_build>=0.11.26,<0.12"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
